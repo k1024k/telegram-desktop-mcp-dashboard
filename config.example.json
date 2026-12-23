@@ -1,0 +1,17 @@
+{
+  "host": "127.0.0.1",
+  "port": 8780,
+  "project_dir": "D:/telegram-desktop-mcp",
+  "control_url": "",
+  "token": "",
+  "port_file": "",
+  "workdir": "",
+  "sidecar_script": "",
+  "sidecar_python": "",
+  "telegram_exe": "",
+  "telegram_args": "",
+  "webhook_url": "",
+  "webhook_token": "",
+  "webhook_secret": "",
+  "webhook_events": ""
+}
